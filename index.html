@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>紹介されたとき 送れる一枚がありますか？｜クリスマス限定3枠 LP制作</title>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --navy:#0a1330;
+  --navy2:#101c42;
+  --green:#0e3326;
+  --green2:#134231;
+  --gold:#d6b25e;
+  --gold-line:#a88a43;
+  --ecru:#f3ecdb;
+  --ecru2:#e9dfc7;
+  --ink:#1a1812;
+  --crimson:#9c1b2e;
+  --serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP","BIZ UDMincho",serif;
+  --sans:"Hiragino Sans","Yu Gothic","Noto Sans JP","Meiryo",sans-serif;
+  --didot:Didot,"Bodoni 72","Bodoni MT","Times New Roman",serif;
+}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:var(--ecru);font-family:var(--serif);font-size:clamp(16px,1.2vw + 12px,18px);line-height:1.95;overflow-x:hidden;word-break:normal;overflow-wrap:anywhere}
+img,svg{max-width:100%}
+a{color:inherit}
+p{margin:0 0 1.1em}
+h1,h2,h3{margin:0;font-weight:700}
+.wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
+.nb{display:inline-block}
+
+/* ---- sections ---- */
+section{padding:clamp(56px,10vw,112px) 0;position:relative}
+.dark-navy{background:var(--navy);color:var(--ecru)}
+.dark-green{background:var(--green);color:var(--ecru)}
+.paper{background:var(--ecru);color:var(--ink)}
+.sec-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,4vw,40px)}
+@media(min-width:880px){.sec-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}}
+.kicker{font-family:var(--didot);font-size:.78rem;letter-spacing:.28em;text-transform:uppercase;margin:0 0 1.2em;display:flex;align-items:center;gap:.9em}
+.kicker::after{content:"";flex:1;height:1px;background:currentColor;opacity:.5}
+.dark-navy .kicker,.dark-green .kicker{color:var(--gold)}
+.paper .kicker{color:var(--green)}
+h2{font-size:clamp(1.55rem,5.2vw,2.5rem);line-height:1.5;letter-spacing:.02em}
+.dark-navy h2,.dark-green h2{color:var(--gold)}
+.paper h2{color:var(--green)}
+
+/* ---- first view ---- */
+.fv{
+  padding-top:0;padding-bottom:clamp(28px,5vw,56px);
+  background-color:var(--navy);
+  background-image:
+    radial-gradient(1px 1px at 12% 18%,rgba(243,236,219,.75) 98%,transparent),
+    radial-gradient(1px 1px at 63% 9%,rgba(243,236,219,.6) 98%,transparent),
+    radial-gradient(1.5px 1.5px at 84% 31%,rgba(214,178,94,.8) 98%,transparent),
+    radial-gradient(1px 1px at 38% 44%,rgba(243,236,219,.45) 98%,transparent),
+    radial-gradient(1px 1px at 91% 72%,rgba(243,236,219,.5) 98%,transparent),
+    radial-gradient(1px 1px at 22% 83%,rgba(243,236,219,.4) 98%,transparent),
+    radial-gradient(1.5px 1.5px at 50% 66%,rgba(214,178,94,.55) 98%,transparent),
+    linear-gradient(180deg,#070e24 0%,var(--navy) 55%,var(--navy2) 100%);
+  background-size:340px 300px,420px 360px,500px 420px,300px 340px,380px 300px,460px 380px,540px 460px,100% 100%;
+}
+.masthead{border-top:3px solid var(--gold-line);border-bottom:1px solid var(--gold-line);display:flex;justify-content:space-between;gap:1em;padding:.7em 0;margin-bottom:clamp(20px,4vw,44px);font-family:var(--didot);color:var(--gold);font-size:.8rem;letter-spacing:.24em;text-transform:uppercase}
+.masthead span:last-child{font-family:var(--serif);letter-spacing:.2em}
+.fv h1{color:var(--gold);font-size:clamp(2.1rem,9.2vw,5.2rem);line-height:1.34;letter-spacing:.01em;max-width:14em;margin-bottom:clamp(14px,2.5vw,24px)}
+.fv .lead{font-size:clamp(1.02rem,3.6vw,1.35rem);line-height:1.9;max-width:34em;margin-bottom:clamp(14px,2.5vw,22px)}
+.facts{list-style:none;margin:0 0 clamp(16px,3vw,26px);padding:0;display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--gold-line)}
+.facts li{padding:.8em 0;border-bottom:1px solid rgba(168,138,67,.55);font-size:.98rem;line-height:1.7}
+.facts li.price{font-size:1.02rem}
+.facts li.price b{font-family:var(--didot);font-size:2.1rem;color:var(--gold);font-weight:400;letter-spacing:.02em;margin-right:.08em}
+@media(min-width:760px){
+  .facts{grid-template-columns:1.2fr 1fr 1.4fr;border-bottom:1px solid var(--gold-line)}
+  .facts li{border-bottom:0;padding:1em 1.2em;border-left:1px solid rgba(168,138,67,.55)}
+  .facts li:first-child{border-left:0;padding-left:0}
+}
+
+/* ---- buttons ---- */
+.cta{display:inline-block;max-width:100%;background:var(--crimson);color:#fbf6ea;text-decoration:none;font-family:var(--sans);font-weight:700;font-size:clamp(1rem,3.8vw,1.15rem);line-height:1.5;letter-spacing:.04em;padding:1.05em 1.8em;border-radius:2px;border:1px solid #c0384a;text-align:center}
+.cta:hover,.cta:focus-visible{background:#b3263a}
+.cta:focus-visible,.link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.link{display:inline-block;font-family:var(--sans);font-weight:700;font-size:.98rem;text-decoration:none;padding:.75em 1.4em;border:1px solid currentColor;border-radius:2px;letter-spacing:.04em}
+.dark-navy .link,.dark-green .link{color:var(--ecru)}
+.link:hover{background:rgba(243,236,219,.12)}
+.url{display:block;font-family:var(--sans);font-size:.78rem;line-height:1.6;opacity:.75;margin:.8em 0 1.1em}
+
+/* ---- scene ---- */
+.scene .body p,.difference .body p{font-size:clamp(1rem,3.5vw,1.12rem)}
+.scene .body p.pull,.difference .body p.pull{margin-top:1.8em;padding-top:1.4em;border-top:1px solid var(--gold-line);font-size:clamp(1.15rem,4.2vw,1.45rem);line-height:1.75;color:var(--ecru);font-weight:700}
+
+/* ---- choice ---- */
+.choices{border-top:2px solid var(--green)}
+.choice{padding:1.5em 0;border-bottom:1px solid rgba(14,51,38,.35)}
+.choice h3{font-size:clamp(1.15rem,4.2vw,1.4rem);line-height:1.55;color:var(--ink);margin-bottom:.4em}
+.choice p{margin:0}
+.after{margin-top:2em;margin-bottom:0}
+
+/* ---- works ---- */
+.work{padding:1.6em 0;border-top:1px solid var(--gold-line)}
+.work:last-child{border-bottom:1px solid var(--gold-line)}
+.work h3{font-size:clamp(1.15rem,4.2vw,1.4rem);color:var(--ecru);margin-bottom:.5em;line-height:1.55}
+.work p{margin:0}
+
+/* ---- process ---- */
+.steps{list-style:none;margin:0;padding:0;border-top:2px solid var(--green)}
+.steps li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);gap:.6em 1rem;padding:1.5em 0;border-bottom:1px solid rgba(14,51,38,.35)}
+.steps .n{font-family:var(--didot);font-size:clamp(2.4rem,9vw,3.4rem);line-height:1;color:var(--green);font-weight:400}
+.steps h3{font-size:clamp(1.1rem,4vw,1.3rem);line-height:1.55;margin-bottom:.35em;color:var(--ink)}
+.steps p{margin:0}
+
+/* ---- scope ---- */
+.scope-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:2em;margin-bottom:2em}
+@media(min-width:640px){.scope-cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3em}}
+.scope-cols h3{font-family:var(--sans);font-size:.85rem;letter-spacing:.2em;color:var(--gold);border-bottom:1px solid var(--gold-line);padding-bottom:.7em;margin-bottom:.4em}
+.scope-cols ul{list-style:none;margin:0;padding:0}
+.scope-cols li{padding:.65em 0 .65em 1.6em;position:relative;border-bottom:1px solid rgba(168,138,67,.3)}
+.scope-cols .in li::before{content:"+";position:absolute;left:0;color:var(--gold);font-family:var(--sans);font-weight:700}
+.scope-cols .out li{opacity:.88}
+.scope-cols .out li::before{content:"\2013";position:absolute;left:.1em;color:var(--ecru);opacity:.7;font-family:var(--sans)}
+.scope .closing{font-size:clamp(1.05rem,3.8vw,1.25rem);line-height:1.85;margin:0;font-weight:700}
+
+/* ---- price ---- */
+.price-sec{background:var(--navy2);background-image:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%)}
+.big3{font-family:var(--didot);color:var(--gold);font-size:clamp(5rem,26vw,11rem);line-height:.9;font-weight:400;display:block;margin:0 0 .1em}
+.price-sec h2{margin-bottom:1em}
+.price-sec .why p{font-size:clamp(1rem,3.5vw,1.1rem)}
+.terms{margin:2em 0 1.6em;border-top:1px solid var(--gold-line)}
+.terms div{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2em 1.4em;padding:.9em 0;border-bottom:1px solid rgba(168,138,67,.55)}
+.terms dt{font-family:var(--sans);font-size:.82rem;letter-spacing:.2em;color:var(--gold);min-width:3.5em}
+.terms dd{margin:0;font-size:clamp(1.05rem,4vw,1.25rem)}
+.terms dd.yen{font-family:var(--didot);font-size:clamp(2rem,8vw,3rem);line-height:1.2;color:var(--ecru);letter-spacing:.02em}
+.terms dd.yen small{font-family:var(--serif);font-size:1.1rem;margin-left:.1em}
+.price-sec .end{margin-bottom:1.8em;font-weight:700}
+.survey-note{border:1px solid var(--gold-line);padding:1em 1.2em;background:rgba(214,178,94,.08);line-height:1.85}
+
+/* ---- about ---- */
+.about .name{font-size:clamp(1.6rem,6vw,2.6rem);line-height:1.5}
+.about p{font-size:clamp(1rem,3.5vw,1.1rem)}
+.about p.key{border-left:3px solid var(--green);padding-left:1em;margin-top:1.6em;margin-bottom:0}
+
+/* ---- faq ---- */
+.faq dl{margin:0;border-top:1px solid var(--gold-line)}
+.faq .qa{padding:1.5em 0;border-bottom:1px solid var(--gold-line)}
+.faq dt{font-weight:700;color:var(--ecru);font-size:clamp(1.05rem,3.9vw,1.2rem);line-height:1.65;margin-bottom:.5em;display:grid;grid-template-columns:1.9em minmax(0,1fr)}
+.faq dd{margin:0;display:grid;grid-template-columns:1.9em minmax(0,1fr)}
+.faq .m{font-family:var(--didot);color:var(--gold);font-weight:400}
+.faq dd p{margin:0}
+
+/* ---- apply ---- */
+.apply{background:var(--green);text-align:left;overflow:hidden}
+.apply .wrap{max-width:860px}
+.apply h2{font-size:clamp(1.9rem,7.6vw,3.6rem);line-height:1.4;margin-bottom:.7em}
+.apply p{font-size:clamp(1rem,3.6vw,1.15rem);margin-bottom:2em}
+.apply::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:var(--gold-line)}
+
+/* ---- Christmas animation (strong) ---- */
+.snow-layer{position:fixed;inset:0;pointer-events:none;z-index:60;overflow:hidden}
+.snowflake{position:absolute;top:-4vh;color:#fff;opacity:.9;animation-name:snowfall;animation-timing-function:linear;animation-iteration-count:infinite;text-shadow:0 0 8px rgba(255,255,255,.9);will-change:transform}
+@keyframes snowfall{0%{transform:translate3d(0,-4vh,0) rotate(0deg)}25%{transform:translate3d(2.2vw,28vh,0) rotate(90deg)}50%{transform:translate3d(-1.6vw,55vh,0) rotate(180deg)}75%{transform:translate3d(2vw,82vh,0) rotate(270deg)}100%{transform:translate3d(-1vw,108vh,0) rotate(360deg)}}
+.lights{position:fixed;top:0;left:0;right:0;height:34px;pointer-events:none;z-index:61;display:flex;justify-content:space-around;align-items:flex-start}
+.lights i{width:11px;height:11px;border-radius:50%;margin-top:10px;position:relative;animation:bulb 1s ease-in-out infinite alternate}
+.lights i::before{content:"";position:absolute;left:50%;top:-11px;width:2px;height:11px;background:rgba(214,178,94,.75);transform:translateX(-50%)}
+.lights i:nth-child(4n+1){background:#ffdf6b;box-shadow:0 0 16px 5px rgba(255,223,107,.85)}
+.lights i:nth-child(4n+2){background:#ff4d5e;box-shadow:0 0 16px 5px rgba(255,77,94,.8);animation-delay:.25s}
+.lights i:nth-child(4n+3){background:#59e39a;box-shadow:0 0 16px 5px rgba(89,227,154,.75);animation-delay:.5s}
+.lights i:nth-child(4n){background:#7cc7ff;box-shadow:0 0 16px 5px rgba(124,199,255,.8);animation-delay:.75s}
+@keyframes bulb{from{opacity:.45;transform:scale(.82)}to{opacity:1;transform:scale(1.22)}}
+.fv{position:relative;overflow:hidden}
+.fv h1{background:linear-gradient(100deg,#b98f3e 0%,#f4d98a 28%,#fff3c4 50%,#d6b25e 72%,#b98f3e 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:goldShine 3.2s ease-in-out infinite}
+@keyframes goldShine{0%,100%{background-position:110% 0}50%{background-position:-10% 0}}
+.ornament{position:absolute;border-radius:50%;pointer-events:none;z-index:1;animation:swing 3.4s ease-in-out infinite;transform-origin:50% -60px;box-shadow:inset -8px -10px 18px rgba(0,0,0,.35),0 0 24px rgba(214,178,94,.35)}
+.ornament::before{content:"";position:absolute;left:50%;top:-64px;width:2px;height:64px;background:linear-gradient(rgba(214,178,94,0),rgba(214,178,94,.9))}
+.ornament::after{content:"";position:absolute;left:22%;top:16%;width:26%;height:18%;border-radius:50%;background:rgba(255,255,255,.75);filter:blur(1px)}
+.ornament.red{width:58px;height:58px;right:7%;top:110px;background:radial-gradient(circle at 32% 28%,#ff8b96,#c51f36 55%,#6d0d1d)}
+.ornament.gold{width:42px;height:42px;right:18%;top:210px;background:radial-gradient(circle at 32% 28%,#fff0b8,#d6b25e 55%,#8a6828);animation-delay:.7s}
+.ornament.green{width:34px;height:34px;left:4%;top:170px;background:radial-gradient(circle at 32% 28%,#9ff0c2,#1d7a4c 55%,#0b3d27);animation-delay:1.2s}
+@keyframes swing{0%,100%{transform:rotate(7deg)}50%{transform:rotate(-7deg)}}
+.cta{position:relative;overflow:hidden;isolation:isolate;animation:ctaPulse 1.5s ease-in-out infinite;box-shadow:0 0 0 0 rgba(255,77,94,.65),0 14px 34px rgba(0,0,0,.35);will-change:transform}
+.cta::before{content:"\2726";margin-right:.55em;color:#ffe58a;animation:twinkle .8s ease-in-out infinite alternate;display:inline-block}
+.cta::after{content:"";position:absolute;top:-20%;bottom:-20%;left:-35%;width:28%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-22deg);animation:ctaShine 2.1s ease-in-out infinite;z-index:1;pointer-events:none}
+.cta:hover,.cta:focus-visible{animation:ctaWiggle .45s ease-in-out infinite;background:#c51f36}
+.cta:active{transform:scale(.97)}
+@keyframes ctaPulse{0%,100%{transform:translateY(0) scale(1);box-shadow:0 0 0 0 rgba(255,77,94,.6),0 14px 34px rgba(0,0,0,.35)}50%{transform:translateY(-4px) scale(1.045);box-shadow:0 0 0 14px rgba(255,77,94,0),0 20px 42px rgba(0,0,0,.4)}}
+@keyframes ctaShine{0%,35%{left:-35%}75%,100%{left:125%}}
+@keyframes ctaWiggle{0%,100%{transform:scale(1.07) rotate(-1.2deg)}50%{transform:scale(1.1) rotate(1.2deg)}}
+@keyframes twinkle{from{transform:scale(.75) rotate(0deg);opacity:.65}to{transform:scale(1.3) rotate(35deg);opacity:1}}
+.link{animation:linkBounce 2.4s ease-in-out infinite;transition:background .2s,transform .2s}
+.link:hover{transform:translateY(-3px) scale(1.04)}
+@keyframes linkBounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.big3{animation:big3Swing 2.6s ease-in-out infinite;transform-origin:50% 0;text-shadow:0 0 34px rgba(214,178,94,.45)}
+@keyframes big3Swing{0%,100%{transform:rotate(-2.5deg) scale(1)}50%{transform:rotate(2.5deg) scale(1.05)}}
+.facts li.price b,.terms dd.yen{display:inline-block;animation:priceSparkle 1.8s ease-in-out infinite}
+@keyframes priceSparkle{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.reveal{opacity:0;transform:translateY(34px) scale(.985);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.9,.25,1.2)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:640px){.ornament.red{right:3%;top:92px;width:44px;height:44px}.ornament.gold{right:16%;top:176px;width:32px;height:32px}.ornament.green{display:none}.lights i{width:9px;height:9px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.snow-layer,.lights,.ornament{display:none}.reveal{opacity:1;transform:none}}
+
+</style>
+</head>
+<body>
+
+<header class="fv">
+  <div class="wrap">
+    <div class="masthead"><span>CHRISTMAS LIMITED</span><span>3枠限定</span></div>
+    <h1><span class="nb">紹介されたとき送れる</span><span class="nb">一枚がありますか？</span></h1>
+    <p class="lead">自己紹介でも、セミナーでも。今いちばん作りたいLPを、壁打ちしながら1枚に仕上げます。LP屋に原稿を渡すのではなく、ヒアリングとコーチングで、まだ言葉になっていない想いから引き出します。</p>
+    <ul class="facts">
+      <li>壁打ちセッション30分×2回込み</li>
+      <li class="price"><b>29,800</b>円（税込）</li>
+      <li>募集は2026年12月27日23:59まで</li>
+    </ul>
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdKcjOhL1beqgaWnrXbhJbmCD1s8srVOU8jgcalatWsEAia9w/viewform">クリスマス限定3枠に申し込む</a>
+  </div>
+</header>
+
+<main>
+
+<section class="dark-green scene">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Scene</p>
+      <h2>名刺を渡したあとに開く場所がない</h2>
+    </div>
+    <div class="body">
+      <p>「詳しくはこちらです」と送れるものがなくて、結局、長い説明文を打ってしまう。</p>
+      <p>SNSで興味を持ってもらえても、次に何を見ればいいのか分からないまま、話が流れていく。</p>
+      <p>セミナーを開きたいのに、案内文を毎回ゼロから書いている。</p>
+      <p class="pull">足りないのは、熱量ではありません。相手が迷わず開けて、申し込みまで進める一枚です。</p>
+    </div>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Choose</p>
+      <h2>今いちばん送りたい一枚を選んでください</h2>
+    </div>
+    <div>
+      <div class="choices">
+        <div class="choice">
+          <h3>紹介された人に送りたい</h3>
+          <p>自分が何者で、誰のどんな力になれるのかが伝わる自己紹介LP</p>
+        </div>
+        <div class="choice">
+          <h3>セミナーや講座に集めたい</h3>
+          <p>日時、内容、参加する理由、申込先まで迷わず進めるセミナーLP</p>
+        </div>
+        <div class="choice">
+          <h3>サービスを申し込んでほしい</h3>
+          <p>悩み、できること、価格、申込先を一つの流れにまとめたサービスLP</p>
+        </div>
+      </div>
+      <p class="after">いずれもLPは1枚、申し込み先は1つに絞ります。あれもこれも詰め込むのではなく、読んだ人が次の一歩を選べる形にします。</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-green difference">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Difference</p>
+      <h2>LP屋ではありません</h2>
+    </div>
+    <div class="body">
+      <p>普通のLP制作は、原稿を渡すところから始まります。でも、本当に止まっているのは原稿の前です。誰に届けたいのか。何を申し込んでほしいのか。自分ではまだ言葉にできていない想いは何なのか。</p>
+      <p>深田の壁打ちは、ただの打ち合わせではありません。ヒアリングとコーチングセッションを通して、本当にやりたいことと、言語化できていないところを引き出します。自己覚醒セッション550回超で磨いてきた聞き方で、あなたの言葉が立ち上がるところから一緒に作ります。</p>
+      <p class="pull">だから、できあがるのはきれいな一枚だけではありません。自分が何を届けたい人なのかが言葉になり、紹介されたときに迷わず送れる一枚になります。コーチングで言葉を掘り起こして、そのままLPまで仕上げる。それが29,800円です。正直、めちゃめちゃお得です。</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-navy">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Works</p>
+      <h2>まずは実物を見てください</h2>
+    </div>
+    <div>
+      <div class="work">
+        <h3>深田貴士 本人LP</h3>
+        <p>紹介された相手に、仕事と人柄を一枚で伝えるためのLP</p>
+        <span class="url">https://fukada-takashi-lp.fukada-takashi.workers.dev</span>
+        <a class="link" href="https://fukada-takashi-lp.fukada-takashi.workers.dev" target="_blank" rel="noopener">本人LPを見る</a>
+      </div>
+      <div class="work">
+        <h3>現役教養大学 LP</h3>
+        <p>京都・現役教養大学の世界観を伝え、無料体験講座へつなぐコミュニティLP</p>
+        <span class="url">https://geneki-kyoyo-preview.vercel.app/</span>
+        <a class="link" href="https://geneki-kyoyo-preview.vercel.app/" target="_blank" rel="noopener">現役教養大学LPを見る</a>
+      </div>
+      <div class="work">
+        <h3>あべの医介塾 LP</h3>
+        <p>大阪・阿倍野で医療介護職がつながる交流会を伝え、参加へつなぐコミュニティLP</p>
+        <span class="url">https://takashi-fukada-123.github.io/abeno-ikaijuku/</span>
+        <a class="link" href="https://takashi-fukada-123.github.io/abeno-ikaijuku/" target="_blank" rel="noopener">あべの医介塾LPを見る</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Process</p>
+      <h2>言葉を固めてから作ります</h2>
+    </div>
+    <ol class="steps">
+      <li>
+        <span class="n">1</span>
+        <div>
+          <h3>ヒアリングシートに記入</h3>
+          <p>好きなLP・HPを3つと好きな点、届けたい相手、申し込んでほしい内容・価格・日時、申込み先、使える素材、雰囲気と避けたいもの、公開時期。空欄は打ち合わせで一緒に埋めます。</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">2</span>
+        <div>
+          <h3>壁打ちセッション 30分・1回目</h3>
+          <p>誰に、何を、どう申し込んでほしいのか。言葉と構成を一緒に固めます。</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">3</span>
+        <div>
+          <h3>初稿を作る</h3>
+          <p>好きなLPの色合い、動線、内容を参考にしながら、あなたの言葉で一枚に組み立てます。</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">4</span>
+        <div>
+          <h3>壁打ちセッション 30分・2回目</h3>
+          <p>実際の画面を見ながら、読みにくいところ、伝わりにくいところを直します。</p>
+        </div>
+      </li>
+      <li>
+        <span class="n">5</span>
+        <div>
+          <h3>公開と軽い修正</h3>
+          <p>公開後の軽い修正は1回まで含みます。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="dark-green scope">
+  <div class="wrap">
+    <p class="kicker">Scope</p>
+    <h2 style="margin-bottom:1.2em">今回作るのは一枚に集中します</h2>
+    <div class="scope-cols">
+      <div class="in">
+        <h3>含むもの</h3>
+        <ul>
+          <li>LP1枚の文章と構成</li>
+          <li>壁打ちセッション30分×2回</li>
+          <li>申込み先1つへのボタン接続</li>
+          <li>公開後の軽い修正1回</li>
+        </ul>
+      </div>
+      <div class="out">
+        <h3>含まないもの</h3>
+        <ul>
+          <li>複数ページのホームページ</li>
+          <li>公式LINEの構築</li>
+          <li>発信の型づくり</li>
+        </ul>
+      </div>
+    </div>
+    <p class="closing">広げる前に、まず送れる一枚を持つ。そこに集中するから、年末年始の短い期間でも形にできます。</p>
+  </div>
+</section>
+
+<section class="dark-navy price-sec">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Price</p>
+      <span class="big3" aria-hidden="true">3</span>
+      <h2>クリスマス限定 3枠だけ</h2>
+    </div>
+    <div class="why">
+      <p>通常は、導線まるごと構築59,800円の中核として受けているLP制作です。</p>
+      <p>年末年始に時間が取れること、そして新しい事例を作りたいことから、今回はLP制作だけを切り出して、3枠限定で受けます。</p>
+      <p class="survey-note">この価格は、実績づくりのための限定価格です。完成後に短いアンケートへのご協力をお願いします。ご紹介の際は実名か匿名かを選べ、公開前に内容を確認していただきます。</p>
+      <dl class="terms">
+        <div><dt>価格</dt><dd class="yen">29,800<small>円（税込）</small></dd></div>
+        <div><dt>募集</dt><dd>2026年12月27日23:59まで</dd></div>
+      </dl>
+      <p class="end">3枠が埋まった時点で終了します。</p>
+      <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdKcjOhL1beqgaWnrXbhJbmCD1s8srVOU8jgcalatWsEAia9w/viewform">クリスマス限定3枠に申し込む</a>
+    </div>
+  </div>
+</section>
+
+<section class="paper about">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">About</p>
+      <h2 class="name">作るのは深田貴士です</h2>
+    </div>
+    <div>
+      <p>看護師歴20年。看護師・医療特化型の組織構築ファシリテーターとして、医療現場の業務改善と、人が辞めずに働ける組織づくりに関わっています。</p>
+      <p class="key">LPで大事にしているのは、きれいな言葉を並べることではありません。紹介された相手が開いた瞬間に、「この人に頼むと何が変わるのか」が分かることです。</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-navy faq">
+  <div class="wrap sec-grid">
+    <div>
+      <p class="kicker">Q&amp;A</p>
+      <h2>よくある質問</h2>
+    </div>
+    <dl>
+      <div class="qa">
+        <dt><span class="m">Q.</span><span>何を作ればいいか決まっていません</span></dt>
+        <dd><span class="m">A.</span><p>大丈夫です。自己紹介、セミナー、サービスのうち、今いちばん送りたい一枚を、ヒアリングシートと1回目の壁打ちで一緒に決めます。</p></dd>
+      </div>
+      <div class="qa">
+        <dt><span class="m">Q.</span><span>素材がそろっていません</span></dt>
+        <dd><span class="m">A.</span><p>使える写真やプロフィール、実績があれば十分です。空欄は打ち合わせで一緒に埋めます。</p></dd>
+      </div>
+      <div class="qa">
+        <dt><span class="m">Q.</span><span>好きなLPが思い浮かびません</span></dt>
+        <dd><span class="m">A.</span><p>雰囲気が近いホームページや、色が好きなページでも大丈夫です。3つ選ぶのが難しければ、避けたい雰囲気から一緒に探します。</p></dd>
+      </div>
+      <div class="qa">
+        <dt><span class="m">Q.</span><span>修正は何回できますか</span></dt>
+        <dd><span class="m">A.</span><p>初稿後の2回目の壁打ちで画面を見ながら直し、公開後の軽い修正は1回まで含みます。</p></dd>
+      </div>
+      <div class="qa">
+        <dt><span class="m">Q.</span><span>公式LINEや発信の仕組みも作れますか</span></dt>
+        <dd><span class="m">A.</span><p>今回のクリスマス限定には含みません。まずはLP1枚に集中し、広げるかどうかは公開後に相談してください。</p></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <h2>送れる一枚を今年のうちに決める</h2>
+    <p>募集は2026年12月27日23:59まで。限定3枠が埋まった時点で終了します。</p>
+    <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdKcjOhL1beqgaWnrXbhJbmCD1s8srVOU8jgcalatWsEAia9w/viewform">クリスマス限定3枠に申し込む</a>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce){
+    var lights=document.createElement('div');lights.className='lights';lights.setAttribute('aria-hidden','true');
+    for(var i=0;i<28;i++){lights.appendChild(document.createElement('i'));}
+    document.body.appendChild(lights);
+    var snow=document.createElement('div');snow.className='snow-layer';snow.setAttribute('aria-hidden','true');
+    var marks=['\u2744','\u2726','\u2022','\u2733'];
+    for(var j=0;j<14;j++){
+      var f=document.createElement('span');f.className='snowflake';f.textContent=marks[j%marks.length];
+      f.style.left=(Math.random()*100)+'vw';
+      f.style.fontSize=(9+Math.random()*20)+'px';
+      f.style.animationDuration=(6+Math.random()*8)+'s';
+      f.style.animationDelay=(-Math.random()*12)+'s';
+      f.style.opacity=(0.45+Math.random()*0.55).toFixed(2);
+      snow.appendChild(f);
+    }
+    document.body.appendChild(snow);
+    var fv=document.querySelector('.fv');
+    if(fv){['red','gold','green'].forEach(function(c){var o=document.createElement('span');o.className='ornament '+c;o.setAttribute('aria-hidden','true');fv.appendChild(o);});}
+  }
+  var targets=document.querySelectorAll('section .wrap, .work, .choice, .steps li, .faq .qa');
+  if('IntersectionObserver' in window && !reduce){
+    targets.forEach(function(el){el.classList.add('reveal');});
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0.12});
+    targets.forEach(function(el){io.observe(el);});
+  }
+})();
+</script>
+
+</body>
+</html>
